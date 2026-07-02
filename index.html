@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanya K | Software Engineer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Lavanya K, a Software Engineer specializing in full-stack architectures, backend logic, and robust automated workflows.">
+    <meta name="keywords" content="Lavanya K, Software Engineer, Full-Stack Developer, Flask, Python, Java, SQLite, MySQL, ReactJS, Portfolio">
+    <meta name="author" content="Lavanya K">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lavanya K | Software Engineer Portfolio">
+    <meta property="og:description" content="Explore Lavanya K's software engineering projects, tech stack, and professional credentials.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Gradients -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+
+    <!-- 1. Glassmorphism Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                Lavanya<span>K</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Internship</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#experience" class="mobile-link">Internship</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#certifications" class="mobile-link">Certifications</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <main class="main-content">
+        <!-- 2. High-Impact Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="section-container hero-container">
+                <div class="hero-badge fade-in">
+                    <span class="pulse-dot"></span>
+                    Available for Open Opportunities
+                </div>
+                <h1 class="hero-title fade-in">
+                    Engineering <span class="gradient-text">Intelligent Systems.</span><br>
+                    Building <span class="gradient-text">Scalable Solutions.</span>
+                </h1>
+                <p class="hero-subtitle fade-in">
+                    Hi, I'm Lavanya K, a Computer Science Engineer specializing in full-stack web architectures, backend logic, and robust automated workflows.
+                </p>
+                <div class="hero-actions fade-in">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Engineering Work
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/lavanya-k363" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                        Connect on LinkedIn
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+                
+                <div class="hero-socials fade-in">
+                    <span class="social-label">Find me on</span>
+                    <div class="social-line"></div>
+                    <a href="https://github.com/Lav363" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub Profile">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/lavanya-k363" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn Profile">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- 3. About & Tech Matrix Grid -->
+        <section class="about-section scroll-reveal" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Profile Overview</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Left Column: Professional Summary -->
+                    <div class="about-info card glass">
+                        <div class="card-glow"></div>
+                        <div class="about-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        </div>
+                        <h3>The Engineering Philosophy</h3>
+                        <p>
+                            I am a Computer Science Engineer specializing in Full-Stack Development and Software Architecture. With a passion for building robust, scalable, and high-performance applications, I focus on bridging intuitive frontend designs with highly-optimized backend architectures and reliable database systems.
+                        </p>
+                        <p>
+                            My engineering foundation is built upon <strong>Object-Oriented Software Engineering (OOSE)</strong> methodologies, database normalization, and full-cycle API testing. Whether establishing secure relational schemas or engineering interactive web applications, my focus remains constant: <strong>delivering performance, durability, and scalability</strong>.
+                        </p>
+                        <p>
+                            I enjoy solving complex computational problems, optimizing database queries, and orchestrating deployment workflows using containerization and version control tools to guarantee code safety and delivery speed.
+                        </p>
+                    </div>
+
+                    <!-- Right Column: Interactive Tech Stack Matrix -->
+                    <div class="about-matrix card glass">
+                        <div class="card-glow"></div>
+                        <div class="matrix-header">
+                            <div class="about-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                            </div>
+                            <h3>Technology Stack Matrix</h3>
+                        </div>
+                        <p class="matrix-desc">
+                            Select a category below to highlight specific languages, frameworks, or developer tools in my core toolkit.
+                        </p>
+                        
+                        <div class="matrix-filters">
+                            <button class="matrix-filter active" data-filter="all">All Skills</button>
+                            <button class="matrix-filter" data-filter="languages">Languages</button>
+                            <button class="matrix-filter" data-filter="web">Web &amp; Frameworks</button>
+                            <button class="matrix-filter" data-filter="tools">Tools &amp; Databases</button>
+                        </div>
+
+                        <div class="matrix-grid">
+                            <!-- Core Languages -->
+                            <div class="tech-badge" data-category="languages">
+                                <span class="tech-icon">
+                                    <!-- Java SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                                </span>
+                                <span class="tech-name">Java</span>
+                            </div>
+                            <div class="tech-badge" data-category="languages">
+                                <span class="tech-icon">
+                                    <!-- Python SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                                </span>
+                                <span class="tech-name">Python</span>
+                            </div>
+                            <div class="tech-badge" data-category="languages">
+                                <span class="tech-icon">
+                                    <!-- SQL SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                                </span>
+                                <span class="tech-name">SQL</span>
+                            </div>
+
+                            <!-- Web & Frameworks -->
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- ReactJS SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(30 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(90 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(150 12 12)"></ellipse><circle cx="12" cy="12" r="1.5"></circle></svg>
+                                </span>
+                                <span class="tech-name">ReactJS</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- NodeJS SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3.5 7v10L12 22l8.5-5V7L12 2z"></path><polyline points="12 22 12 12 20.5 7"></polyline><line x1="12" y1="12" x2="3.5" y2="7"></line></svg>
+                                </span>
+                                <span class="tech-name">Node.js</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- ExpressJS SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                </span>
+                                <span class="tech-name">Express.js</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- Flask SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"></path><path d="M9 17v-5a3 3 0 0 1 6 0v5"></path></svg>
+                                </span>
+                                <span class="tech-name">Flask</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- HTML5 SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                                </span>
+                                <span class="tech-name">HTML5</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- CSS3 SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </span>
+                                <span class="tech-name">CSS3</span>
+                            </div>
+                            <div class="tech-badge" data-category="web">
+                                <span class="tech-icon">
+                                    <!-- JavaScript SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18a6 6 0 0 1-6-6V2h4v10a2 2 0 0 0 2 2 2 2 0 0 0 2-2V2h4v10a6 6 0 0 1-6 6z"></path></svg>
+                                </span>
+                                <span class="tech-name">JavaScript</span>
+                            </div>
+
+                            <!-- Tools & Databases -->
+                            <div class="tech-badge" data-category="tools">
+                                <span class="tech-icon">
+                                    <!-- MySQL SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path><path d="M12 12v10"></path></svg>
+                                </span>
+                                <span class="tech-name">MySQL</span>
+                            </div>
+                            <div class="tech-badge" data-category="tools">
+                                <span class="tech-icon">
+                                    <!-- SQLite SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                                </span>
+                                <span class="tech-name">SQLite</span>
+                            </div>
+                            <div class="tech-badge" data-category="tools">
+                                <span class="tech-icon">
+                                    <!-- Postman / Server SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                                </span>
+                                <span class="tech-name">Postman API Tool</span>
+                            </div>
+                            <div class="tech-badge" data-category="tools">
+                                <span class="tech-icon">
+                                    <!-- Git SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="6" y1="9" x2="6" y2="15"></line><path d="M9 18h3a3 3 0 0 0 3-3V9"></path></svg>
+                                </span>
+                                <span class="tech-name">Git</span>
+                            </div>
+                            <div class="tech-badge" data-category="tools">
+                                <span class="tech-icon">
+                                    <!-- VS Code SVG -->
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg>
+                                </span>
+                                <span class="tech-name">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured Production Projects -->
+        <section class="projects-section scroll-reveal" id="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Selected Engineering Works</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card card glass">
+                        <div class="project-image-placeholder project-1-bg">
+                            <div class="project-overlay"></div>
+                            <span class="project-tag">Full-Stack Application</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Nursing Allocation Management System</h3>
+                            <p class="project-description">
+                                A full-stack Nurse Allocation Management System built using ReactJS, Node.js, Express.js, and MySQL. The system automates nurse scheduling, shift allocation, leave management, and workload tracking with secure role-based authentication and RESTful APIs.
+                            </p>
+                            
+                            <div class="project-tech-row">
+                                <span class="project-tech-tag">ReactJS</span>
+                                <span class="project-tech-tag">Node.js</span>
+                                <span class="project-tech-tag">Express.js</span>
+                                <span class="project-tech-tag">MySQL</span>
+                                <span class="project-tech-tag">RESTful APIs</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://github.com/Lav363/nursing-allocation-management-system" target="_blank" rel="noopener noreferrer" class="btn btn-card-primary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    View Source Code
+                                </a>
+                                <button class="btn btn-card-secondary doc-btn" data-doc="project-1">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    Architecture Doc
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card card glass">
+                        <div class="project-image-placeholder project-2-bg">
+                            <div class="project-overlay"></div>
+                            <span class="project-tag">Desktop Application</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Apex Stock Trader</h3>
+                            <p class="project-description">
+                                A Java Swing-based Stock Trading Simulation Platform featuring portfolio management, interactive buying/selling validation routines, dynamic state tracking, and a transaction tracking ledger. Built to demonstrate clean OOP architecture.
+                            </p>
+                            
+                            <div class="project-tech-row">
+                                <span class="project-tech-tag">Java Swing</span>
+                                <span class="project-tech-tag">OOP Design</span>
+                                <span class="project-tech-tag">State Management</span>
+                                <span class="project-tech-tag">Ledger Logging</span>
+                                <span class="project-tech-tag">Thread Control</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://github.com/Lav363/Apex-Stock-Trader_CodeAlpha" target="_blank" rel="noopener noreferrer" class="btn btn-card-primary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    View Source Code
+                                </a>
+                                <button class="btn btn-card-secondary doc-btn" data-doc="project-2">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    Architecture Doc
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card card glass">
+                        <div class="project-image-placeholder project-3-bg">
+                            <div class="project-overlay"></div>
+                            <span class="project-tag">Computer Vision &amp; AI</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Safety Compliance Detector</h3>
+                            <p class="project-description">
+                                A Python-based automation and compliance classification pipeline. Uses automated visual analysis scripts to verify safety gear guidelines, check compliance states, and log event alerts dynamically to facilitate security audits.
+                            </p>
+                            
+                            <div class="project-tech-row">
+                                <span class="project-tech-tag">Python</span>
+                                <span class="project-tech-tag">Automation</span>
+                                <span class="project-tech-tag">Compliance Checks</span>
+                                <span class="project-tech-tag">Data Parsing</span>
+                                <span class="project-tech-tag">Event Logging</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://github.com/Lav363/Safety-compliance-detector" target="_blank" rel="noopener noreferrer" class="btn btn-card-primary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    View Source Code
+                                </a>
+                                <button class="btn btn-card-secondary doc-btn" data-doc="project-3">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    Architecture Doc
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Architecture Modal (Recruiter Viewport Expansion) -->
+        <div class="modal-overlay" id="doc-modal">
+            <div class="modal card glass">
+                <button class="modal-close" aria-label="Close documentation popup">&times;</button>
+                <div class="modal-body" id="modal-content-area">
+                    <!-- Dynamic Content Loaded by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Full Stack Development Internship - Nandha Infotech -->
+        <section class="experience-section scroll-reveal" id="experience">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Industry Experience</span>
+                    <h2 class="section-title">Full Stack Development Internship</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <!-- Internship Summary Card -->
+                <div class="internship-summary-card card glass">
+                    <div class="card-glow"></div>
+                    <div class="internship-header">
+                        <div class="internship-title-block">
+                            <h3>Full Stack Development Intern</h3>
+                            <span class="company-tag">Nandha Infotech</span>
+                        </div>
+                        <div class="internship-date-block">
+                            <span class="date-badge">2025</span>
+                        </div>
+                    </div>
+                    <p class="internship-desc">
+                        Completed a Full Stack Development Internship focused on industry-oriented software development practices, modern development tools, and real-world project implementation. Gained hands-on experience in modern web architectures, containerization, orchestration, and API testing.
+                    </p>
+
+                    <div class="internship-details-grid">
+                        <!-- Key Learning Areas -->
+                        <div class="learning-areas-col">
+                            <h4>Key Learning Areas</h4>
+                            <ul class="learning-list">
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>SWOT Analysis &amp; Professional Development</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>LinkedIn Optimization &amp; Personal Branding</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Technology Stack Research &amp; Selection</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>User Authentication &amp; Authorization Concepts</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>UI/UX Design Principles &amp; Wireframing</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Git/GitHub Version Control &amp; Team Workflows</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Docker Containerization Fundamentals</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Kubernetes Orchestration Basics</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>API Testing &amp; Endpoint Integration in Postman</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Full Stack Workflow &amp; Best Practices</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Skills Acquired -->
+                        <div class="skills-acquired-col">
+                            <h4>Skills Acquired</h4>
+                            <div class="skills-category-grid">
+                                <!-- Category 1: Frontend & UI/UX -->
+                                <div class="skills-category-card">
+                                    <h5>Frontend &amp; UI/UX</h5>
+                                    <div class="skills-badge-container">
+                                        <span class="skill-badge">HTML5</span>
+                                        <span class="skill-badge">CSS3</span>
+                                        <span class="skill-badge">JavaScript</span>
+                                        <span class="skill-badge">UI/UX Design</span>
+                                        <span class="skill-badge">Wireframing</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Category 2: Backend & API Testing -->
+                                <div class="skills-category-card">
+                                    <h5>Backend &amp; APIs</h5>
+                                    <div class="skills-badge-container">
+                                        <span class="skill-badge">API Integration</span>
+                                        <span class="skill-badge">Postman</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Category 3: DevOps & Infrastructure -->
+                                <div class="skills-category-card">
+                                    <h5>DevOps &amp; Infra</h5>
+                                    <div class="skills-badge-container">
+                                        <span class="skill-badge">Git &amp; GitHub</span>
+                                        <span class="skill-badge">Docker</span>
+                                        <span class="skill-badge">Kubernetes</span>
+                                    </div>
+                                </div>
+
+                                <!-- Category 4: Professional Competencies -->
+                                <div class="skills-category-card">
+                                    <h5>Professional</h5>
+                                    <div class="skills-badge-container">
+                                        <span class="skill-badge">Problem Solving</span>
+                                        <span class="skill-badge">Collaboration</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Completed during Internship -->
+                <div class="internship-projects-section">
+                    <h3 class="subsection-title">Projects Completed During Internship</h3>
+                    <div class="internship-projects-grid">
+                        
+                        <!-- Internship Project 1: Weather Application -->
+                        <div class="internship-project-card card glass">
+                            <div class="card-glow"></div>
+                            <div class="internship-project-visual project-weather-bg">
+                                <div class="visual-mesh"></div>
+                                <span class="visual-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M6.34 17.66l-1.41 1.41M12 20v2M17.66 17.66l1.41 1.41M2 12h2M6.34 6.34l-1.41-1.41"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                                </span>
+                            </div>
+                            <div class="internship-project-info">
+                                <h4>Weather Application</h4>
+                                <p>Developed a responsive weather application utilizing API integration to query and display real-time metrics including temperature, humidity, and atmospheric conditions. Tested and validated API payloads using Postman.</p>
+                                <div class="project-tech-row">
+                                    <span class="project-tech-tag">HTML</span>
+                                    <span class="project-tech-tag">CSS</span>
+                                    <span class="project-tech-tag">JavaScript</span>
+                                    <span class="project-tech-tag">API Integration</span>
+                                    <span class="project-tech-tag">Postman</span>
+                                </div>
+                                <a href="https://github.com/Lav363/Weather-lightening-dashboard" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                                    View Repository
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Internship Project 2: Tamil Nadu School Map Finder -->
+                        <div class="internship-project-card card glass">
+                            <div class="card-glow"></div>
+                            <div class="internship-project-visual project-map-bg">
+                                <div class="visual-mesh"></div>
+                                <span class="visual-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </span>
+                            </div>
+                            <div class="internship-project-info">
+                                <h4>Tamil Nadu School Map Finder</h4>
+                                <p>Built an interactive map-based search application to locate schools across Tamil Nadu. Features location filter controls, pin plotting, and custom popups to improve general user accessibility and search latency.</p>
+                                <div class="project-tech-row">
+                                    <span class="project-tech-tag">HTML</span>
+                                    <span class="project-tech-tag">CSS</span>
+                                    <span class="project-tech-tag">JavaScript</span>
+                                    <span class="project-tech-tag">Maps Integration</span>
+                                </div>
+                                <a href="https://github.com/Lav363/tn-school-finder" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                                    View Repository
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+
+
+                        
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Credentials & Certifications Hub -->
+        <section class="certifications-section scroll-reveal" id="certifications">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Verified Accomplishments</span>
+                    <h2 class="section-title">Credentials &amp; Certifications</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Java beginners (Coursera) -->
+                    <div class="cert-card card glass">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon oracle-color">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            </div>
+                            <div class="cert-meta">
+                                <h3>Java Programming</h3>
+                                <span class="issuer">Coursera</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">
+                            Core validation in Object-Oriented Java Programming, control flows, data types, inheritance structures, classes, exception handling, and standard package architectures.
+                        </p>
+                        <a href="assets/certs/java_beginners.pdf" target="_blank" rel="noopener noreferrer" class="btn-verify">
+                            Verify Credential
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+
+                    <!-- Oracle AI Foundations -->
+                    <div class="cert-card card glass">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon oracle-color">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                            </div>
+                            <div class="cert-meta">
+                                <h3>OCI AI Foundations</h3>
+                                <span class="issuer">Oracle Academy</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">
+                            Certification in Artificial Intelligence foundations, Machine Learning, Deep Learning concepts, Neural Networks, and Oracle Cloud Infrastructure AI integration tools.
+                        </p>
+                        <a href="assets/certs/oracle_ai.pdf" target="_blank" rel="noopener noreferrer" class="btn-verify">
+                            Verify Credential
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+
+                    <!-- Cisco Python -->
+                    <div class="cert-card card glass">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon cisco-color">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                            </div>
+                            <div class="cert-meta">
+                                <h3>PCAP Python Programming</h3>
+                                <span class="issuer">Cisco Networking Academy</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">
+                            Comprehensive validation in Python programming essentials, data structures, control statements, algorithms, OOP implementation, exception handling, and file operations.
+                        </p>
+                        <a href="assets/certs/cisco_python.pdf" target="_blank" rel="noopener noreferrer" class="btn-verify">
+                            Verify Credential
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+
+                    <!-- Cisco JS -->
+                    <div class="cert-card card glass">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon guvi-color">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18a6 6 0 0 1-6-6V2h4v10a2 2 0 0 0 2 2 2 2 0 0 0 2-2V2h4v10a6 6 0 0 1-6 6z"></path></svg>
+                            </div>
+                            <div class="cert-meta">
+                                <h3>JavaScript Essentials 1</h3>
+                                <span class="issuer">Cisco Networking Academy</span>
+                            </div>
+                        </div>
+                        <p class="cert-desc">
+                            Certification in JavaScript client-side operations, variables, control statements, functions, dynamic array manipulation, and fundamental web scripting.
+                        </p>
+                        <a href="assets/certs/cisco_javascript.pdf" target="_blank" rel="noopener noreferrer" class="btn-verify">
+                            Verify Credential
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Validated Contact Section & Footer -->
+        <section class="contact-section scroll-reveal" id="contact">
+            <div class="section-container">
+                <div class="contact-banner card glass">
+                    <div class="card-glow"></div>
+                    <div class="banner-content">
+                        <h2>Reviewing my profile for an open role?</h2>
+                        <p>Let's build something scalable together. I am currently open to internship, co-op, and full-time software engineering roles.</p>
+                    </div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left Side: Network Details -->
+                    <div class="contact-details">
+                        <div class="section-header">
+                            <span class="section-subtitle">Reach Out</span>
+                            <h2 class="section-title">Contact Channels</h2>
+                            <div class="title-line"></div>
+                        </div>
+                        
+                        <p class="contact-text">
+                            Feel free to contact me via email or connect with me on professional networks. I typically respond within 24 business hours.
+                        </p>
+
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-info">
+                                    <span>Direct Email</span>
+                                    <a href="mailto:lavanyaviji410@gmail.com">lavanyaviji410@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <!-- LinkedIn -->
+                            <div class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </div>
+                                <div class="method-info">
+                                    <span>LinkedIn Professional Net</span>
+                                    <a href="https://linkedin.com/in/lavanya-k363" target="_blank" rel="noopener noreferrer">linkedin.com/in/lavanya-k363</a>
+                                </div>
+                            </div>
+
+                            <!-- GitHub -->
+                            <div class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </div>
+                                <div class="method-info">
+                                    <span>GitHub Codebase</span>
+                                    <a href="https://github.com/Lav363" target="_blank" rel="noopener noreferrer">github.com/Lav363</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Validated Contact Form -->
+                    <div class="contact-form-container card glass">
+                        <div class="card-glow"></div>
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <div class="input-wrapper">
+                                    <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                    <span class="validation-status"></span>
+                                </div>
+                                <span class="error-message">Name is required.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Company Email</label>
+                                <div class="input-wrapper">
+                                    <input type="email" id="form-email" name="email" placeholder="john.doe@company.com" required>
+                                    <span class="validation-status"></span>
+                                </div>
+                                <span class="error-message">Please enter a valid company email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <div class="input-wrapper">
+                                    <textarea id="form-message" name="message" rows="5" placeholder="Details about your open role or project..." required></textarea>
+                                    <span class="validation-status"></span>
+                                </div>
+                                <span class="error-message">Message content cannot be blank.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                        
+                        <!-- Form Success Overlay -->
+                        <div class="form-success-overlay" id="form-success">
+                            <div class="success-content">
+                                <div class="success-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <h3>Message Sent!</h3>
+                                <p>Thank you for reaching out. Lavanya K will get in touch with you shortly.</p>
+                                <button class="btn btn-secondary btn-reset-form" id="btn-reset-form">Send Another Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">Lavanya<span>K</span></a>
+                <p>Engineering Intelligent Systems. Building Scalable Solutions.</p>
+            </div>
+            <div class="footer-right">
+                <p>&copy; 2026 Lavanya K. All rights reserved.</p>
+                <p class="legal-attribution">Designed for performance and technical assessment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
