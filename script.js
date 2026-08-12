@@ -214,6 +214,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 <li><strong>Violation Trigger:</strong> Automatically logs alerts if a worker lacks safety equipment, preventing manual monitoring.</li>
                 <li><strong>Performance:</strong> Headless process execution ensures continuous monitoring without UI latency.</li>
             </ul>
+        `,
+        'project-4': `
+            <h3 class="modal-title">E-Commerce Data Engineering &amp; Analytics</h3>
+            <p class="modal-text"><strong>Core Architecture:</strong> End-to-end data pipeline — Python ETL for extraction, cleaning, and transformation; MySQL for structured storage; advanced SQL analytics; and an interactive Power BI dashboard for business insights.</p>
+
+            <h4 class="modal-section-title">Pipeline Execution Sequence</h4>
+            <ul class="modal-list">
+                <li><strong>ETL Layer (Python + Pandas):</strong> Extracts raw sales data from CSV/Excel sources, cleans and transforms it using Pandas, then loads it into MySQL.</li>
+                <li><strong>MySQL Storage:</strong> Structured relational schema stores orders, customers, products, categories, and regions for efficient querying.</li>
+                <li><strong>SQL Analytics Engine:</strong> 45+ analytical queries using aggregations, CTEs, CASE WHEN, and window functions to generate business insights.</li>
+                <li><strong>Power BI Dashboard:</strong> Interactive visualisations with KPI cards, Top 10 Products by Sales, and slicers for Order Year, Category, and Region.</li>
+            </ul>
+
+            <h4 class="modal-section-title">Key Business Results</h4>
+            <ul class="modal-list">
+                <li><strong>Total Sales:</strong> ~$15.36M</li>
+                <li><strong>Total Profit:</strong> ~$2.30M &nbsp;|&nbsp; <strong>Profit Margin:</strong> ~15%</li>
+                <li><strong>Total Orders:</strong> ~9,867 &nbsp;|&nbsp; <strong>Total Customers:</strong> 793</li>
+                <li><strong>Insights Covered:</strong> Sales, profit, customers, products, categories, regions, and discounts.</li>
+            </ul>
         `
     };
 
