@@ -234,8 +234,320 @@ document.addEventListener('DOMContentLoaded', () => {
                 <li><strong>Total Orders:</strong> ~9,867 &nbsp;|&nbsp; <strong>Total Customers:</strong> 793</li>
                 <li><strong>Insights Covered:</strong> Sales, profit, customers, products, categories, regions, and discounts.</li>
             </ul>
+        `,
+
+        /* ── UI/UX Case Studies ── */
+
+        'uiux-1': `
+            <div class="cs-hero">
+                <h3>CampusFlow</h3>
+                <p class="cs-subtitle">Student Placement &amp; Internship Management Platform</p>
+                <p>A student-focused platform designed to simplify internship and placement discovery, applications, deadlines, and interview tracking — giving students full visibility into their career journey from one place.</p>
+                <div class="cs-tools-row">
+                    <span class="cs-tool-badge">Figma</span>
+                    <span class="cs-tool-badge">UI/UX Design</span>
+                    <span class="cs-tool-badge">User Flows</span>
+                    <span class="cs-tool-badge">Prototyping</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">1. Overview</p>
+                <p>CampusFlow is a design concept for a web-based student platform that centralizes internship and placement management. The goal was to eliminate the fragmented experience students have when navigating placements across spreadsheets, WhatsApp groups, and institutional portals.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">2. Problem</p>
+                <p>Students face three core pain points during placement season: they miss application deadlines because reminders are scattered, they have no centralized way to track interview stages, and they can't easily discover relevant opportunities matching their skills.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">3. Target User</p>
+                <p>Final and pre-final year engineering students actively applying for internships and placements, managing multiple applications simultaneously.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">4. User Persona</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <span>[ CampusFlow — User Persona ]</span>
+                    <span class="cs-img-label">Upload your Figma persona screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">5. User Journey</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    <span>[ CampusFlow — User Journey Map ]</span>
+                    <span class="cs-img-label">Upload your Figma journey map screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">6. Information Architecture</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="5"/><rect x="14" y="3" width="7" height="5"/><rect x="3" y="13" width="7" height="5"/><rect x="14" y="13" width="7" height="5"/><line x1="6.5" y1="8" x2="6.5" y2="13"/><line x1="17.5" y1="8" x2="17.5" y2="13"/><line x1="6.5" y1="10.5" x2="17.5" y2="10.5"/></svg>
+                    <span>[ CampusFlow — Information Architecture ]</span>
+                    <span class="cs-img-label">Upload your IA diagram here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">7. User Flow</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="3"/><line x1="12" y1="8" x2="12" y2="12"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="16" x2="12" y2="19"/></svg>
+                    <span>[ CampusFlow — User Flow Diagram ]</span>
+                    <span class="cs-img-label">Upload your Figma user flow here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">8. Wireframes</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        <span>[ Dashboard Wireframe ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        <span>[ Application Tracker Wireframe ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">9. Design System</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></svg>
+                    <span>[ CampusFlow — Design System (Colors, Typography, Components) ]</span>
+                    <span class="cs-img-label">Upload your design system / style guide screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">10. High-Fidelity UI</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <span>[ Dashboard — Final UI ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <span>[ Job Discovery — Final UI ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">11. Prototype</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>[ CampusFlow — Interactive Prototype Preview ]</span>
+                    <span class="cs-img-label">Add your Figma prototype link or screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">12. Future Improvements</p>
+                <ul>
+                    <li>AI-based internship recommendations based on student skills and past applications</li>
+                    <li>Recruiter-facing portal for companies to post opportunities directly</li>
+                    <li>Interview preparation module with curated resources per company</li>
+                    <li>Notification system integration via email and push alerts</li>
+                </ul>
+            </div>
+        `,
+
+        'uiux-2': `
+            <div class="cs-hero">
+                <h3>CollegeConnect</h3>
+                <p class="cs-subtitle">Student Campus Experience Platform</p>
+                <p>A centralized student experience platform designed to organize timetables, assignments, announcements, events, campus services, and notifications — giving students a single, clear view of their academic life.</p>
+                <div class="cs-tools-row">
+                    <span class="cs-tool-badge">Figma</span>
+                    <span class="cs-tool-badge">UI/UX Design</span>
+                    <span class="cs-tool-badge">Information Architecture</span>
+                    <span class="cs-tool-badge">Responsive Design</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">1. Overview</p>
+                <p>CollegeConnect is a design concept for a unified campus student portal. The platform brings together the core tools students need daily — timetable, assignments, announcements, events — into one clean, responsive interface.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">2. Problem</p>
+                <p>Students currently rely on multiple disconnected sources: notice boards, WhatsApp groups, a separate LMS, and verbal announcements. This creates missed deadlines, information overload, and a fragmented daily experience.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">3. User Needs</p>
+                <ul>
+                    <li>A single place to see today's timetable and upcoming assignments</li>
+                    <li>Reliable, timely announcements from departments and administration</li>
+                    <li>Campus event discovery without checking multiple channels</li>
+                    <li>Access to campus services (library, transport, facilities) from one screen</li>
+                </ul>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">4. Information Architecture</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="5"/><rect x="14" y="3" width="7" height="5"/><rect x="3" y="13" width="7" height="5"/><rect x="14" y="13" width="7" height="5"/><line x1="6.5" y1="8" x2="6.5" y2="13"/><line x1="17.5" y1="8" x2="17.5" y2="13"/><line x1="6.5" y1="10.5" x2="17.5" y2="10.5"/></svg>
+                    <span>[ CollegeConnect — Information Architecture ]</span>
+                    <span class="cs-img-label">Upload your IA sitemap here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">5. User Flow</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="3"/><line x1="12" y1="8" x2="12" y2="12"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="16" x2="12" y2="19"/></svg>
+                    <span>[ CollegeConnect — User Flow ]</span>
+                    <span class="cs-img-label">Upload your Figma user flow here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">6. Wireframes</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        <span>[ Home Dashboard Wireframe ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        <span>[ Announcements Wireframe ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">7. High-Fidelity UI</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <span>[ Home — Final UI ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <span>[ Timetable View — Final UI ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">8. Prototype</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>[ CollegeConnect — Prototype Preview ]</span>
+                    <span class="cs-img-label">Add your Figma prototype link or screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">9. Future Improvements</p>
+                <ul>
+                    <li>Responsive mobile-first redesign for student smartphone use</li>
+                    <li>Integration with institutional ERP for live timetable and attendance data</li>
+                    <li>Role-based views for faculty, admin, and students</li>
+                    <li>Dark mode and accessibility enhancements</li>
+                </ul>
+            </div>
+        `,
+
+        'uiux-3': `
+            <div class="cs-hero">
+                <h3>FinTrack</h3>
+                <p class="cs-subtitle">Student Personal Expense Management App</p>
+                <p>A mobile experience designed to help students track expenses, manage budgets, categorize spending, and understand their monthly financial activity through a clean and approachable interface.</p>
+                <div class="cs-tools-row">
+                    <span class="cs-tool-badge">Figma</span>
+                    <span class="cs-tool-badge">Mobile UI</span>
+                    <span class="cs-tool-badge">UI/UX Design</span>
+                    <span class="cs-tool-badge">Prototyping</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">1. Overview</p>
+                <p>FinTrack is a mobile app design concept for student personal finance. The focus was on creating a non-intimidating, visually approachable experience that helps students stay aware of their spending without feeling overwhelmed by numbers.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">2. Problem</p>
+                <p>Students often lose track of small daily expenses (food, transport, subscriptions) because existing finance apps feel complex or are designed for professionals. A student-focused, minimal budgeting tool was identified as a clear gap.</p>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">3. User Flow</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="3"/><line x1="12" y1="8" x2="12" y2="12"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="16" x2="12" y2="19"/></svg>
+                    <span>[ FinTrack — User Flow ]</span>
+                    <span class="cs-img-label">Upload your Figma user flow here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">4. Wireframes</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        <span>[ Home Wireframe ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        <span>[ Add Expense Wireframe ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">5. UI Design</p>
+                <div class="cs-grid-2">
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        <span>[ Dashboard — Final UI ]</span>
+                    </div>
+                    <div class="cs-img-placeholder">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        <span>[ Budget Overview — Final UI ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">6. Components</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></svg>
+                    <span>[ FinTrack — UI Component Library ]</span>
+                    <span class="cs-img-label">Upload your component sheet screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">7. Prototype</p>
+                <div class="cs-img-placeholder">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>[ FinTrack — Interactive Prototype Preview ]</span>
+                    <span class="cs-img-label">Add your Figma prototype link or screenshot here</span>
+                </div>
+            </div>
+
+            <div class="cs-section">
+                <p class="cs-section-title">8. Future Improvements</p>
+                <ul>
+                    <li>Spending analytics with visual charts per category</li>
+                    <li>Monthly budget goal setting and progress tracking</li>
+                    <li>UPI/bank statement import for automatic expense logging</li>
+                    <li>Shared expense splitting for roommates</li>
+                </ul>
+            </div>
         `
     };
+
 
     docButtons.forEach(btn => {
         btn.addEventListener('click', () => {
